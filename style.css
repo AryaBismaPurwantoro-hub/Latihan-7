@@ -1,0 +1,39 @@
+body {
+    background-color: #282c34; /* Warna latar belakang gelap */
+    color: #61dafb; /* Warna teks biru terang khas digital */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    flex-direction: column;
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+    border: 3px solid #61dafb;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(97, 218, 251, 0.5); /* Efek cahaya neon */
+}
+
+.clock {
+    font-size: 4em; /* Ukuran jam yang besar */
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    white-space: pre-wrap; /* Memastikan spasi dan baris baru terbaca */
+}
+
+.name-tag p {
+    margin: 5px 0;
+    font-size: 1.2em;
+    color: #f7f7f7; /* Warna putih untuk nama */
+}
+
+#my-name {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #1be225; /* Warna yang berbeda untuk nama utama */
+}
